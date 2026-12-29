@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+  <style>
+    :root { font-family: system-ui, -apple-system, sans-serif; color-scheme: light; }
+    body { margin: 0; padding: 2rem 1rem; background: #f8fafc; color: #0f172a; }
+    main { max-width: 32rem; margin: 0 auto; padding: 1.75rem; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 0.75rem; }
+    .field { display: flex; flex-direction: column; gap: 0.35rem; margin-block-end: 1.25rem; }
+    input { font: inherit; font-size: max(1rem, 1em); min-height: 48px; padding: 0.6rem 0.75rem; border: 1px solid #64748b; border-radius: 0.4rem; box-sizing: border-box; }
+    input:focus-visible, button:focus-visible { outline: 3px solid #0b57d0; outline-offset: 2px; }
+    button { font: inherit; font-weight: 600; min-height: 48px; padding: 0.7rem 1.25rem; border: 0; border-radius: 0.4rem; background: #0f172a; color: #ffffff; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Student Registration Form</h1>
+    <form action="/addStudent" method="POST">
+      <div class="field">
+        <label for="student-name">Name</label>
+        <input type="text" id="student-name" name="name" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="student-email">Email</label>
+        <input type="email" id="student-email" name="email" autocomplete="email" inputmode="email" required>
+      </div>
+      <div class="field">
+        <label for="student-rollno">Roll Number</label>
+        <input type="text" id="student-rollno" name="rollno" inputmode="numeric" pattern="\d+" required>
+      </div>
+      <div class="field">
+        <label for="student-branch">Branch</label>
+        <input type="text" id="student-branch" name="branch" required>
+      </div>
+      <button type="submit">Submit</button>
+    </form>
+  </main>
+</body>
+</html>

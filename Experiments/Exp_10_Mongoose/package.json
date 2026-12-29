@@ -1,0 +1,18 @@
+{
+  "name": "assignment_10",
+  "version": "1.0.0",
+  "description": "Experiment 10: Clean Express + MongoDB project structured for GitHub",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": ["express", "mongodb", "mongoose", "rest-api"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.0"
+  }
+}

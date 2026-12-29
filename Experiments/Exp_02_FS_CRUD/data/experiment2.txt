@@ -1,0 +1,2 @@
+Line 1: Updated record via fs.writeFile.
+Line 2: Retained after update.

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Express HTML Server</title>
+  <style>
+    :root { font-family: system-ui, -apple-system, sans-serif; color-scheme: light; }
+    body { margin: 0; line-height: 1.6; color: #1e293b; background: #f8fafc; }
+    header { background: #0f172a; color: #f8fafc; padding: 1rem 1.5rem; }
+    nav ul { list-style: none; display: flex; gap: 1.25rem; margin: 0; padding: 0; }
+    nav a { color: #e2e8f0; text-decoration: none; font-weight: 600; }
+    nav a[aria-current="page"] { color: #38bdf8; text-decoration: underline; }
+    main { max-width: 48rem; margin: 2rem auto; padding: 1.5rem; background: #ffffff; border-radius: 0.75rem; border: 1px solid #e2e8f0; }
+    footer { text-align: center; padding: 1.5rem; color: #475569; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about" aria-current="page">About</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>About This Experiment</h1>
+    <p>Experiment 6 demonstrates how Express.js routes can read static HTML files asynchronously with the built-in <code>fs</code> module and send them to the client.</p>
+    <section aria-labelledby="stack-heading">
+      <h2 id="stack-heading">Key Concepts Covered</h2>
+      <ul>
+        <li>Express routing for <code>/</code>, <code>/about</code>, and <code>/contact</code></li>
+        <li>Asynchronous file reads using <code>fs.readFile(..., "utf8")</code></li>
+        <li>Semantic HTML5 document structure and landmarks</li>
+      </ul>
+    </section>
+  </main>
+  <footer>FSD Workshop-I (25VA351) &mdash; Experiment 6</footer>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "exp-03-basic-http-server",
+  "version": "1.0.0",
+  "description": "Experiment 3: Basic HTTP server using http.createServer()",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["nodejs", "http", "server"],
+  "author": "",
+  "license": "ISC"
+}

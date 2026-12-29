@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Express HTML Server</title>
+  <style>
+    :root { font-family: system-ui, -apple-system, sans-serif; color-scheme: light; }
+    body { margin: 0; line-height: 1.6; color: #1e293b; background: #f8fafc; }
+    header { background: #0f172a; color: #f8fafc; padding: 1rem 1.5rem; }
+    nav ul { list-style: none; display: flex; gap: 1.25rem; margin: 0; padding: 0; }
+    nav a { color: #e2e8f0; text-decoration: none; font-weight: 600; }
+    nav a[aria-current="page"] { color: #38bdf8; text-decoration: underline; }
+    main { max-width: 48rem; margin: 2rem auto; padding: 1.5rem; background: #ffffff; border-radius: 0.75rem; border: 1px solid #e2e8f0; }
+    footer { text-align: center; padding: 1.5rem; color: #475569; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="/" aria-current="page">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Welcome to Express HTML Server</h1>
+    <p>This page is served from <code>Pages/Home.html</code> using Node.js <code>fs.readFile</code> and Express.js.</p>
+    <section aria-labelledby="routes-heading">
+      <h2 id="routes-heading">Available Routes</h2>
+      <ul>
+        <li><code>GET /</code> &mdash; Serves <code>Home.html</code></li>
+        <li><code>GET /about</code> &mdash; Serves <code>About.html</code></li>
+        <li><code>GET /contact</code> &mdash; Serves <code>Contact.html</code></li>
+      </ul>
+    </section>
+  </main>
+  <footer>FSD Workshop-I (25VA351) &mdash; Experiment 6</footer>
+</body>
+</html>
