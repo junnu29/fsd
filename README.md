@@ -64,12 +64,12 @@ Each experiment may have its own setup instructions in its folder-level README.
 
 ## Author
 
-**Md anees**  
-**2500320100707**
+**Janhvi pathak**  
+**2500320100590**
 B.Tech – Computer Science and Engineering  
 ABES Engineering College
 
-- GitHub: [zaid786-collab](https://github.com/md-anees-collab)
+
 
 ---
 
